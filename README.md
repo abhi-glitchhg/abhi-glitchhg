@@ -27,9 +27,9 @@ Feel free to Contact
 # :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3](https://github.com/abhi-glitchhg/abhi-glitchhg/issues/3#issuecomment-5429032068) in [abhi-glitchhg/abhi-glitchhg](https://github.com/abhi-glitchhg/abhi-glitchhg)
-2. 🗣 Commented on [#3](https://github.com/abhi-glitchhg/abhi-glitchhg/issues/3#issuecomment-5428928250) in [abhi-glitchhg/abhi-glitchhg](https://github.com/abhi-glitchhg/abhi-glitchhg)
-3. 🗣 Commented on [#3](https://github.com/abhi-glitchhg/abhi-glitchhg/issues/3#issuecomment-5428431043) in [abhi-glitchhg/abhi-glitchhg](https://github.com/abhi-glitchhg/abhi-glitchhg)
-4. 🗣 Commented on [#3](https://github.com/abhi-glitchhg/abhi-glitchhg/issues/3#issuecomment-5428341275) in [abhi-glitchhg/abhi-glitchhg](https://github.com/abhi-glitchhg/abhi-glitchhg)
-5. 🗣 Commented on [#8714](https://github.com/pytorch/vision/issues/8714#issuecomment-2460357506) in [pytorch/vision](https://github.com/pytorch/vision)
+1. 🎉 Merged PR [#4](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/4) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+2. 💪 Opened PR [#4](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/4) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+3. 💪 Opened PR [#3](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/3) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+4. 🎉 Merged PR [#1](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/1) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+5. 💪 Opened PR [#2](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/2) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
 <!--END_SECTION:activity-->
