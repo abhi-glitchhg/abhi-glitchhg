@@ -27,9 +27,9 @@ Feel free to Contact
 # :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#15](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/15) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-2. 💪 Opened PR [#15](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/15) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-3. 🎉 Merged PR [#14](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/14) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+1. 🎉 Merged PR [#28](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/28) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+2. 💪 Opened PR [#28](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/28) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+3. 💪 Opened PR [#27](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/27) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
 4. 💪 Opened PR [#14](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/14) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
 5. 🎉 Merged PR [#13](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/13) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
 <!--END_SECTION:activity-->
