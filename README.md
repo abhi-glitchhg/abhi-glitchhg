@@ -27,9 +27,9 @@ Feel free to Contact
 # :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#79](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/79) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-2. 💪 Opened PR [#79](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/79) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-3. 🎉 Merged PR [#78](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/78) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-4. 💪 Opened PR [#78](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/78) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-5. ❌ Closed PR [#77](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/77) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+1. ❌ Closed PR [#95](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/95) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+2. 💪 Opened PR [#95](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/95) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+3. 🎉 Merged PR [#92](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/92) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+4. ❌ Closed PR [#94](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/94) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+5. 💪 Opened PR [#94](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/94) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
 <!--END_SECTION:activity-->
