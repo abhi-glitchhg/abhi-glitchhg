@@ -27,9 +27,9 @@ Feel free to Contact
 # :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#95](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/95) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-2. 💪 Opened PR [#95](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/95) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-3. 🎉 Merged PR [#92](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/92) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-4. ❌ Closed PR [#94](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/94) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
-5. 💪 Opened PR [#94](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/94) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+1. 🎉 Merged PR [#109](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/109) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+2. 💪 Opened PR [#109](https://github.com/deeplearningforsanskrit/rigveda-samhita/pull/109) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+3. 🗣 Commented on [#6](https://github.com/deeplearningforsanskrit/rigveda-samhita/issues/6#issuecomment-8074147940) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+4. 🗣 Commented on [#7](https://github.com/deeplearningforsanskrit/rigveda-samhita/issues/7#issuecomment-8074135557) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
+5. 🗣 Commented on [#9](https://github.com/deeplearningforsanskrit/rigveda-samhita/issues/9#issuecomment-8074109630) in [deeplearningforsanskrit/rigveda-samhita](https://github.com/deeplearningforsanskrit/rigveda-samhita)
 <!--END_SECTION:activity-->
